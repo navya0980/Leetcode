@@ -3,15 +3,17 @@ class Solution {
 
         int n=nums.length;
         k=k%n;
-        int d[]=new int[n];
-        for(int i=n-k;i<n;i++){
-            d[i-(n-k)]=nums[i];
+        reverse(nums,0,n-k-1);
+        reverse(nums,n-k,n-1);
+        reverse(nums,0,n-1);
+    }
+    static void reverse(int[] arr,int s,int e){
+        while(s<e){
+            int temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
         }
-        for(int i=0;i<n-k;i++){
-            d[i+k]=nums[i];
-        }
-        for(int i=0;i<n;i++){
-            nums[i]=d[i];
-        }  
     }
 }
