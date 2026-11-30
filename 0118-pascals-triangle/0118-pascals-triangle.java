@@ -1,23 +1,18 @@
 class Solution {
     public List<List<Integer>> generate(int numRows) {
-        List<List<Integer>> ans=new ArrayList<>();
-        int k=0;
-        while(k<numRows){
-            List<Integer> list=new ArrayList<>();
-            int i=0;
-            while(i<=k){
-                if(i==0||i==k){
-                    list.add(1);
-                }else{
-                    int n=ans.get(k-1).get(i-1)+ans.get(k-1).get(i);
-                    list.add(n);
-                }
-                i++;
-
+        List<List<Integer>> list=new ArrayList<>();
+        for(int i=0;i<numRows;i++){
+            List<Integer> temp=new ArrayList<>();
+            for(int j=0;j<=i;j++){
+                 if(j==0||j==i){
+                    temp.add(1);
+                 }else{
+                    int val=list.get(i-1).get(j-1)+list.get(i-1).get(j);
+                    temp.add(val);
+                 }
             }
-            ans.add(list);
-            k++;
+            list.add(temp);
         }
-        return ans;
+        return list;
     }
 }
