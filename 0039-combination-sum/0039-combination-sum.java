@@ -6,9 +6,9 @@ class Solution {
         return list;
     }
     static void findCombSum(int[] arr,int k,int i,List<List <Integer>> list,List<Integer> temp){
-        if(k<0)
-          return;
+        
         if(i>=arr.length){
+           
             if(k==0){
                 
                 list.add(new ArrayList<>(temp));
@@ -16,9 +16,13 @@ class Solution {
             }
             return;
         }
-        temp.add(arr[i]);
+        
+        if(k>=arr[i]){
+             temp.add(arr[i]);
         findCombSum(arr,k-arr[i],i,list,temp);
         temp.removeLast();
+        }
+        
         findCombSum(arr,k,i+1,list,temp);
 
     }
