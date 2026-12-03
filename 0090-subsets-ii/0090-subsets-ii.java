@@ -1,24 +1,20 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
-       List<List<Integer>> ans=new ArrayList<>();
-        ArrayList<Integer> list=new ArrayList<>();
-         Arrays.sort(nums);
-        combination(0,nums,list,ans);
-        return ans;  
+       Set<List<Integer>> list=new HashSet<>();
+       List<Integer> temp=new ArrayList<>() ;
+       Arrays.sort(nums);
+       findSum(nums,list,temp,0);
+       
+       return new ArrayList<>(list);
     }
-    static void combination(int index,int[] arr,ArrayList list,List<List<Integer>> ans){
-        if(index>=arr.length){
-           if(!ans.contains(list)){
-             ans.add(new ArrayList<>(list));
-           }
+    static void findSum(int[] arr,Set<List<Integer>> list,List<Integer> temp,int i){
+        if(i>=arr.length){
+            list.add(new ArrayList<>(temp));
             return;
         }
-        
-           
-            list.add(arr[index]);
-            combination(index+1,arr,list,ans);
-            list.removeLast();
-            combination(index+1,arr,list,ans);
-        
+        temp.add(arr[i]);
+        findSum(arr,list,temp,i+1);
+        temp.removeLast();
+        findSum(arr,list,temp,i+1);
     }
 }
