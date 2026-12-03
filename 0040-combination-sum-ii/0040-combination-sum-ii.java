@@ -4,7 +4,7 @@ class Solution {
         List<List <Integer>> list=new ArrayList<>();
         List<Integer> temp=new ArrayList<>();
         findCombSum(candidates,target,0,list,temp);
-        return new ArrayList<>(list);
+        return list;
     }
     static void findCombSum(int[] arr,int k,int ind,List<List <Integer>> list,List<Integer> temp){
         
