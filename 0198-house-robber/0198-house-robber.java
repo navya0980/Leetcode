@@ -1,22 +1,16 @@
 class Solution {
     public int rob(int[] nums) {
-     int n=nums.length;
-     int[] dp=new int[n];
-     Arrays.fill(dp,-1);
-     return  findMax(nums,0,dp) ;
-    }
-    static int findMax(int[] nums,int i,int[] dp){
-        if(i>nums.length-1){
-            return 0;
+        int n=nums.length;
+        if(n==1){
+            return nums[0];
         }
-        if(i==nums.length-1){
-            return nums[i];
+        int prev2=nums[0];
+        int prev=Math.max(nums[0],nums[1]);
+        for(int i=2;i<n;i++){
+            int temp=Math.max(prev2+nums[i],prev);
+            prev2=prev;
+            prev=temp;
         }
-        if(dp[i]!=-1)return dp[i];
-       
-        int left=nums[i]+findMax(nums,i+2,dp);
-        int right=findMax(nums,i+1,dp);
-        return dp[i]=Math.max(left,right);
+        return prev;
     }
-
 }
