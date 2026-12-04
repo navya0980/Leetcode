@@ -1,16 +1,18 @@
 class Solution {
-    public int rob(int[] nums) {
-        int[] dp=new int[nums.length+1];
-        Arrays.fill(dp,-1);
-       return fun(nums,nums.length-1,dp); 
-    }
-    static int fun(int[] nums,int n,int[] dp){
-        if(n==0)return nums[n];
-        if(n<0) return 0;
-        if(dp[n]!=-1)return dp[n];
-        int pick=nums[n]+fun(nums,n-2,dp);
-        int notpick=fun(nums,n-1,dp);
-        return dp[n]=Math.max(pick,notpick);
-
+    public int rob(int[] arr) {
+         int n=arr.length;
+        int dp[]=new int[n];
+        int ans=Integer.MIN_VALUE;
+        int index=-1;
+        for(int i=0;i<n;i++){
+            int max=arr[i];
+            for(int j=i-2;j>=0;j--){
+                max=Math.max(max,arr[i]+dp[j]);
+            }
+            dp[i]=max;
+            ans=Math.max(max,ans);
+            
+        }
+        return ans;
     }
 }
