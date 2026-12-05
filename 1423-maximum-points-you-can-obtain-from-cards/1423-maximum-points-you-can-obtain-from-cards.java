@@ -10,10 +10,10 @@ class Solution {
         int sum=maxSum;
         int r=arr.length-1;
         while(r>=arr.length-k){
-            sum-=arr[l];
-            sum+=arr[r];
+            sum-=arr[l--];
+            sum+=arr[r--];
             maxSum=Math.max(sum,maxSum);
-            l--;r--;
+            
         }
         return maxSum;
     }
