@@ -3,8 +3,8 @@ class Solution {
         int maxSum=0;
         int l=0;
         while(l<k){
-            maxSum+=arr[l];
-            l++;
+            maxSum+=arr[l++];
+            
         }
         l--;
         int sum=maxSum;
