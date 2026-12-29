@@ -1,17 +1,17 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int el=0;
-        int count=0;
-        for(int n:nums){
-            if(count==0){
-                el=n;
-            }
-            if(el==n){
-                count++;
-            }else{
-                count--;
-            }
+        Arrays.sort(nums);
+        int num=nums[0];
+        int c=1;
+        for(int i=1;i<nums.length;i++){
+           if(nums[i]==num){
+            c++;
+           }else{
+            num=nums[i];
+            c=1;
+           }
+           if(c>nums.length/2)return nums[i];
         }
-        return el;
+        return num;
     }
 }
