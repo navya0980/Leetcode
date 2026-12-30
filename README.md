@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/navya0980/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/navya0980/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/navya0980/Leetcode/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/navya0980/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/navya0980/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/navya0980/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/navya0980/Leetcode/tree/master/0189-rotate-array) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/navya0980/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/navya0980/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/navya0980/Leetcode/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/navya0980/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/navya0980/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/navya0980/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/navya0980/Leetcode/tree/master/0075-sort-colors) |
