@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/navya0980/Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/navya0980/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/navya0980/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/navya0980/Leetcode/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/navya0980/Leetcode/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/navya0980/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/navya0980/Leetcode/tree/master/0745-find-smallest-letter-greater-than-target) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/navya0980/Leetcode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/navya0980/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/navya0980/Leetcode/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/navya0980/Leetcode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/navya0980/Leetcode/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/navya0980/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/navya0980/Leetcode/tree/master/0957-minimum-add-to-make-parentheses-valid) |
