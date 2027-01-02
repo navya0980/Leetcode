@@ -1,18 +1,18 @@
 class Solution {
     public int[] rearrangeArray(int[] nums) {
         int n=nums.length;
-        int[] pos=new int[n/2];
-        int[] neg=new int[n/2];
-        int i=0,j=0;
+        int[] ans=new int[n];
+        int pos=0;int neg=1;
         for(int num:nums){
-            if(num<0)neg[i++]=num;
-            else pos[j++]=num;
+            if(num<0){
+                ans[neg]=num;
+                neg+=2;
+            }else{
+                ans[pos]=num;
+                pos+=2;
+            }
         }
         
-        for(int k=0;k<n/2;k++){
-                nums[k*2]=pos[k];
-                nums[(k*2)+1]=neg[k];
-        }
-        return nums;
+       return ans;
     }
 }
